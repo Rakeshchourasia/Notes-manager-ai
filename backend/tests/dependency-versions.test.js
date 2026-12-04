@@ -21,7 +21,7 @@ const gte = (a, b) => {
 
 const minimums = {
   backend: { mongoose: '9.9.2', multer: '2.5.0', 'body-parser': '2.4.0', 'proxy-addr': '2.0.8', 'brace-expansion': '5.0.9', 'path-to-regexp': '8.4.0', picomatch: '2.3.2' },
-  frontend: { axios: '1.15.2', 'react-router': '7.14.2', 'react-router-dom': '7.14.2', dompurify: '3.4.17', flatted: '3.4.2', 'form-data': '4.0.6', 'js-yaml': '4.3.0', nanoid: '3.3.12', postcss: '8.5.12', 'source-map-js': '1.2.2', uuid: '11.1.1', vite: '7.3.2' },
+  frontend: { axios: '1.15.2', 'react-router': '7.14.2', 'react-router-dom': '7.14.2', 'cross-spawn': '7.1.0', dompurify: '3.4.17', flatted: '3.4.2', 'form-data': '4.0.6', 'js-yaml': '4.3.0', nanoid: '3.3.12', postcss: '8.5.12', 'source-map-js': '1.2.2', uuid: '11.1.1', vite: '7.3.2' },
 };
 
 for (const [project, pins] of Object.entries(minimums)) {
